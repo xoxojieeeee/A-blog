@@ -1,0 +1,22 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { color-scheme: light; }
+.dark { color-scheme: dark; }
+
+::selection { background: rgba(0,0,0,0.08); }
+.dark ::selection { background: rgba(255,255,255,0.12); }
+
+html {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.prose p { margin-top: 1.05em; margin-bottom: 1.05em; }
+.prose h2 { margin-top: 2.2em; }
+.prose h3 { margin-top: 1.8em; }
+.prose a { text-decoration: none; }
+.prose a:hover { text-decoration: underline; }
+
+* { transition: background-color 140ms ease, border-color 140ms ease, color 140ms ease; }
